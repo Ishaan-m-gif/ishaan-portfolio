@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ishaan Gupta — Resume</title>
+  <meta name="description" content="Resume of Ishaan Gupta, Packaging Designer based in Bhilai, India." />
+  <meta name="robots" content="noindex, follow" />
+  <style>
+    :root {
+      --black: #0B0B0B;
+      --white: #FFFFFF;
+      --gray: #A3A3A3;
+      --light-gray: #D4D4D4;
+      --hair: rgba(0, 0, 0, 0.12);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      background: var(--white);
+      color: var(--black);
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    .page {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 56px 48px 48px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--hair);
+    }
+    h1 {
+      font-size: 36px;
+      letter-spacing: -0.02em;
+      font-weight: 600;
+      line-height: 1;
+    }
+    .role {
+      color: var(--gray);
+      font-size: 14px;
+      margin-top: 6px;
+    }
+    .info {
+      text-align: right;
+      font-size: 12px;
+      color: var(--black);
+    }
+    .info p { margin-bottom: 4px; }
+    .info .domain { color: var(--gray); }
+    .grid {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr;
+      gap: 48px;
+      margin-top: 36px;
+    }
+    .eyebrow {
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      color: var(--gray);
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .block { margin-bottom: 32px; }
+    .block p {
+      font-size: 13px;
+      line-height: 1.55;
+      color: var(--black);
+      margin-bottom: 6px;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 4px;
+    }
+    .row h3 { font-size: 15px; font-weight: 600; }
+    .row .when { font-size: 11px; color: var(--gray); }
+    .sub {
+      font-style: italic;
+      color: var(--gray);
+      font-size: 12px;
+      margin-bottom: 8px;
+    }
+    .hairline { height: 1px; background: var(--hair); margin: 18px 0; }
+    .list li {
+      list-style: none;
+      font-size: 13px;
+      padding: 4px 0;
+    }
+    .list li::before {
+      content: "—  ";
+      color: var(--gray);
+    }
+    .projects li {
+      list-style: none;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--hair);
+      display: flex;
+      gap: 12px;
+      align-items: baseline;
+    }
+    .projects li:last-child { border-bottom: none; }
+    .projects .idx { color: var(--gray); font-size: 11px; width: 24px; }
+    .projects .name { font-weight: 600; font-size: 13px; }
+    .projects .cat { color: var(--gray); font-size: 11px; margin-left: 4px; }
+    .process li {
+      list-style: none;
+      font-size: 12px;
+      padding: 5px 0;
+    }
+    .tools-sub {
+      font-size: 11px;
+      font-weight: 600;
+      margin: 10px 0 4px;
+      color: var(--black);
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 18px;
+      border-top: 1px solid var(--hair);
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      color: var(--gray);
+    }
+    .print-bar {
+      position: sticky;
+      top: 0;
+      background: var(--black);
+      color: var(--white);
+      padding: 12px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+    }
+    .print-bar button {
+      background: var(--white);
+      color: var(--black);
+      border: none;
+      padding: 8px 16px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      letter-spacing: 0.02em;
+    }
+    .print-bar button:hover { opacity: 0.85; }
+    @media print {
+      .print-bar { display: none; }
+      .page { padding: 24px; }
+    }
+    @media (max-width: 720px) {
+      .page { padding: 32px 24px; }
+      header { flex-direction: column; }
+      .info { text-align: left; }
+      .grid { grid-template-columns: 1fr; gap: 32px; }
+      h1 { font-size: 28px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="print-bar">
+    <span>Ishaan Gupta — Resume</span>
+    <button onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <div class="page">
+    <header>
+      <div>
+        <h1>Ishaan Gupta</h1>
+        <p class="role">Packaging Designer</p>
+      </div>
+      <div class="info">
+        <p>Bhilai, Chhattisgarh, India</p>
+        <p>+91 9340640703</p>
+        <p>ishaanx.64@gmail.com</p>
+        <p>@ishaan_graphic</p>
+        <p class="domain">portfolio.ishaan.design</p>
+      </div>
+    </header>
+
+    <div class="grid">
+      <!-- Left column -->
+      <div>
+        <section class="block">
+          <p class="eyebrow">(Profile)</p>
+          <p>Packaging designer based in Bhilai, India, focused on label design, dieline construction, and print-ready artwork. Eight months of focused practice across beverage, food, and cosmetic categories. Long-term goal: founding an independent design studio for product brands.</p>
+        </section>
+
+        <section class="block">
+          <p class="eyebrow">(Experience)</p>
+
+          <div class="row">
+            <h3>Independent Practice</h3>
+            <span class="when">Present</span>
+          </div>
+          <p class="sub">Packaging Design — Self-Initiated</p>
+          <p>Building a focused packaging practice around label design, dieline construction, and print-ready artwork. Daily tools: CorelDRAW, Adobe Illustrator, Photoshop, and AI assistants for research and copy refinement.</p>
+
+          <div class="hairline"></div>
+
+          <div class="row">
+            <h3>Early Practice — Packaging Design</h3>
+            <span class="when">Recent</span>
+          </div>
+          <p class="sub">Foundational Eight Months</p>
+          <p>Eight months of focused work in packaging design across labels, dielines, and surface artwork. Sharpened craft in CorelDRAW for dielines, Illustrator for label systems, and Photoshop for mockups and print finishing.</p>
+
+          <div class="hairline"></div>
+
+          <div class="row">
+            <h3>Building Toward a Studio</h3>
+            <span class="when">Ongoing</span>
+          </div>
+          <p class="sub">Long-Term Goal</p>
+          <p>Working toward founding an independent design company focused on packaging for product brands. This portfolio is the first public draft of that ambition.</p>
+        </section>
+
+        <section class="block">
+          <p class="eyebrow">(Selected Work)</p>
+          <ul class="projects">
+            <li><span class="idx">01</span><div><span class="name">Beverage Label System</span><span class="cat">— Label Design / Dieline</span></div></li>
+            <li><span class="idx">02</span><div><span class="name">Cosmetic Carton Packaging</span><span class="cat">— Packaging Design / Branding</span></div></li>
+            <li><span class="idx">03</span><div><span class="name">Food Product Label</span><span class="cat">— Label Design / Print Preparation</span></div></li>
+          </ul>
+        </section>
+      </div>
+
+      <!-- Right column -->
+      <div>
+        <section class="block">
+          <p class="eyebrow">(Services)</p>
+          <ul class="list">
+            <li>Packaging Design</li>
+            <li>Label Design</li>
+            <li>Product Branding</li>
+            <li>Logo Design</li>
+            <li>Social Media Design</li>
+          </ul>
+        </section>
+
+        <section class="block">
+          <p class="eyebrow">(Skills)</p>
+          <ul class="list">
+            <li>Packaging Design</li>
+            <li>Label Design</li>
+            <li>Dieline Creation</li>
+            <li>Brand Identity</li>
+            <li>Print Preparation</li>
+            <li>Typography</li>
+            <li>Color Theory</li>
+          </ul>
+        </section>
+
+        <section class="block">
+          <p class="eyebrow">(Tools)</p>
+          <p class="tools-sub">Design Software</p>
+          <ul class="list">
+            <li>CorelDRAW</li>
+            <li>Adobe Illustrator</li>
+            <li>Adobe Photoshop</li>
+          </ul>
+          <p class="tools-sub">AI Tools</p>
+          <ul class="list">
+            <li>ChatGPT</li>
+            <li>Other AI Tools</li>
+          </ul>
+        </section>
+
+        <section class="block">
+          <p class="eyebrow">(Process)</p>
+          <ul class="process">
+            <li>01 &nbsp; Brief &amp; Discovery</li>
+            <li>02 &nbsp; Research &amp; Reference</li>
+            <li>03 &nbsp; Dieline &amp; Structure</li>
+            <li>04 &nbsp; Artwork &amp; Typography</li>
+            <li>05 &nbsp; Mockup &amp; Validation</li>
+            <li>06 &nbsp; Print-Ready Handover</li>
+          </ul>
+        </section>
+
+        <section class="block">
+          <p class="eyebrow">(Availability)</p>
+          <p>Open to full-time roles and freelance briefs from packaging companies, brand agencies, and product manufacturers.</p>
+        </section>
+      </div>
+    </div>
+
+    <footer>
+      <span>Ishaan Gupta — Packaging Designer</span>
+      <span>portfolio.ishaan.design</span>
+    </footer>
+  </div>
+</body>
+</html>
